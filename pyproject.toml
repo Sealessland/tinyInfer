@@ -1,0 +1,25 @@
+[project]
+name = "inference"
+version = "0.1.0"
+description = "A teaching-oriented LLM inference engine with FCFS continuous batching."
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "torch>=2.5",
+    "transformers>=4.57.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+miniinfer-generate = "miniinfer.cli_generate:main"
+miniinfer-benchmark = "miniinfer.cli_benchmark:main"
+miniinfer-compare-benchmark = "miniinfer.cli_compare_benchmark:main"

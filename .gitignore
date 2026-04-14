@@ -1,0 +1,38 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+bench-venv/
+nvllm-venv/
+tilelang311/
+
+# Local caches and temp files
+.tmp/
+.pip-cache/
+.modelscope/
+
+# Local model weights
+models/
+
+# Tooling metadata
+.codex/
+.claude/
+src/.codex
+
+# Personal / non-project files
+resume-*.json
+src/resume-*.json
+baseline-real.txt
+torch-
+
+# Local reference repos
+nano-vllm/
+
+# OS / editor noise
+.DS_Store
